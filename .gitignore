@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.deps/
+dist/
+# the dragged-position file lives next to the deployed script, never in the repo
+obs_hud_pos.json
+# local test leftovers
+*.mkv
+err.txt

@@ -1,0 +1,9 @@
+# Runtime packages for the HUD (installed by install.py for the Python that runs it).
+# Tested with Python 3.13 on Windows 11. macOS / Linux are EXPERIMENTAL (see README).
+PySide6-Essentials>=6.8      # the pill UI (antialiased, animated, translucent)
+obsws-python>=1.8            # talks to OBS's built-in WebSocket server
+
+# Global F9 hotkey on macOS / Linux (Windows uses a native API and needs nothing)
+pynput>=1.7; sys_platform != "win32"
+# macOS only: float above full-screen apps, hide the pill from screen recordings
+pyobjc-framework-Cocoa>=10; sys_platform == "darwin"

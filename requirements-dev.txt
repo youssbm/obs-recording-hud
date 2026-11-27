@@ -1,0 +1,4 @@
+# Extra packages only needed to run the tests in tests/ (see AGENTS.md).
+-r requirements.txt
+pillow>=11          # screen grabs of the HUD (tested with 12.3.0)
+imageio-ffmpeg>=0.6 # bundled ffmpeg, used to pull frames out of test recordings (tested with 0.6.0)
